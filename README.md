@@ -1,1 +1,1 @@
-# OST-Freny
+Readme content Updated by sakshi
